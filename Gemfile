@@ -28,5 +28,5 @@ group :test do
   gem 'rack-test', '~> 2.0'
   gem 'rspec', '~> 3.6'
   gem 'simplecov', '~> 1.1'
-  gem 'webmock', '~> 3.8'
+  gem 'webmock', '~> 4.0'
 end
